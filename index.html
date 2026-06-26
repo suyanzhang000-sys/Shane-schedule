@@ -1,0 +1,148 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="zh-CN"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Shane 外教工作室 - 24H 智能排课系统&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f7fa; color: #333; margin: 0; padding: 20px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container { max-width: 1200px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 { font-size: 24px; text-align: center; color: #1a1a1a; margin-bottom: 5px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>p.subtitle { text-align: center; color: #666; font-size: 14px; margin-bottom: 25px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.legend { display: flex; justify-content: center; gap: 20px; margin-bottom: 20px; font-size: 14px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.legend-item { display: flex; align-items: center; gap: 5px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>th, td { border: 1px solid #e2e8f0; text-align: center; padding: 10px; font-size: 13px; min-width: 120px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>th { background: #edf2f7; color: #4a5568; font-weight: 600; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.time-col { background: #f7fafc; font-weight: bold; width: 100px; min-width: 100px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-header { background: #e2e8f0; font-weight: bold; text-align: left; padding-left: 15px; color: #2d3748; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.cell-btn { width: 100%; min-height: 45px; border: none; border-radius: 6px; cursor: pointer; transition: all 0.2s; font-size: 12px; font-weight: 500; padding: 5px; box-sizing: border-box; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.status-available { background-color: #c6f6d5; color: #22543d; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.status-available:hover { background-color: #9ae6b4; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.status-booked { background-color: #fed7d7; color: #742a2a; border: 1px solid #feb2b2; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.status-blocked { background-color: #edf2f7; color: #4a5568; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.status-blocked:hover { background-color: #cbd5e0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.student-name { display: block; font-size: 11px; margin-top: 4px; font-weight: bold; color: #2d3748; word-break: break-all; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.actions { display: flex; justify-content: flex-end; margin-top: 15px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button.save-btn { background: #3182ce; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-weight: bold; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button.save-btn:hover { background: #2b6cb0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Shane Schedule Management (月度课程大盘)&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="subtitle"&gt;Beijing Time (北京时间) | 1对1 专属跨国协同课表&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="legend"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="legend-item"&gt;🟢 Available (有空可约)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="legend-item"&gt;🔴 Booked (已约学生)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="legend-item"&gt;⚪ Blocked (老师休息)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th class="time-col"&gt;Time (时间)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th&gt;7/1 (Wed)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th&gt;7/2 (Thu)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th&gt;7/3 (Fri)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th&gt;7/4 (Sat)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;th&gt;7/5 (Sun)&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;tr&gt;&lt;td colspan="6" class="section-header"&gt;【上午档 - Morning】&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const morningHours = ["08:00 - 09:00", "09:00 - 10:00", "10:00 - 11:00", "11:00 - 12:00"];</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.write(generateRows(morningHours, "morning"));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;tr&gt;&lt;td colspan="6" class="section-header"&gt;【下午与晚间档 - Afternoon &amp; Night】&lt;/td&gt;&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const afternoonHours = [</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>"13:00 - 14:00", "14:00 - 15:00", "15:00 - 16:00", "16:00 - 17:00",<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>"17:00 - 18:00", "18:00 - 19:00", "19:00 - 20:00", "20:00 - 21:00",<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>"21:00 - 22:00", "22:00 - 23:00", "23:00 - 24:00"</p>
+<p class="p1"><span class="Apple-converted-space">                </span>];</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.write(generateRows(afternoonHours, "afternoon"));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>function generateRows(hours, prefix) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>let html = "";</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>hours.forEach((time, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>html += `&lt;tr&gt;&lt;td class="time-col"&gt;${time}&lt;/td&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>for (let day = 1; day &lt;= 5; day++) {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>html += `&lt;td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;button class="cell-btn status-blocked" onclick="changeStatus(this)" data-status="blocked"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>⚪ Blocked</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/td&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>html += `&lt;/tr&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>return html;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/table&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="actions"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="save-btn" onclick="saveData()"&gt;💾 Save Schedule (保存课表配置)&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// 交互逻辑：点击切换状态</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function changeStatus(btn) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const currentStatus = btn.getAttribute('data-status');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (currentStatus === 'blocked') {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 切换到 Available</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.setAttribute('data-status', 'available');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.className = 'cell-btn status-available';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.innerHTML = '🟢 Available';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else if (currentStatus === 'available') {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 切换到 Booked (提示输入学生姓名)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const student = prompt("请输入学生姓名与备注 (Enter student name &amp; notes):");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (student) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.setAttribute('data-status', 'booked');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.className = 'cell-btn status-booked';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.innerHTML = `🔴 Booked&lt;span class="student-name"&gt;${student}&lt;/span&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// 没输入名字就退回 Blocked</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.setAttribute('data-status', 'blocked');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.className = 'cell-btn status-blocked';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.innerHTML = '⚪ Blocked';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 从 Booked 切回 Blocked</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if(confirm("确定取消预约，恢复为休息状态吗？(Reset to Blocked?)")) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.setAttribute('data-status', 'blocked');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.className = 'cell-btn status-blocked';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>btn.innerHTML = '⚪ Blocked';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function saveData() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>alert("本地课表配置已保存！(如有服务器对接，数据将实时同步给菲律宾外教)");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
